@@ -62,7 +62,7 @@ Na parte inferior existem os botões de `Reenquadrar`, que volta o gráfico para
 
 A partir de um modelo digital de terreno, posição e altura do observador, e distância máxima de visibilidade, esta ferramenta gera um arquivo raster com as regiões visíveis ao observador.
 
-Na janela que se abre ao iniciar a ferramenta é possível escolher o arquivo raster do modelo digital de terreno, a altura do observador, a distância máxima de visibilidade e o local do arquivo de saída.
+Na janela que se abre ao iniciar a ferramenta é possível escolher o arquivo raster do modelo digital de terreno, a altura do observador (em metros), a distância máxima de visibilidade (em unidades do mapa, `-1` para sem limite) e o local do arquivo de saída.
 
 Ao usar o botão `Ativar` o mouse se tornará uma cruzeta no mapa do QGIS, clicando com botão esquerdo do mouse sobre o mapa uma janela será exibida, nela o usuário deve confirmar as coordenadas entradas ou, caso deseje, digitar outras, e seu sistema de coordenadas.
 
