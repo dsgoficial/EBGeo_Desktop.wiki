@@ -1,6 +1,6 @@
 O DSGTools, complemento para o QGIS, é desenvolvido pela Diretoria de Serviço Geográfico (DSG), do Exército Brasileiro (EB), a fim de fornecer ferramentas para auxílio nas atividades de preparo e emprego da tropa. Tais funcionalidades são desenvolvidas em concordância com Manual de Geoinformação e Caderno de Instrução de Geoinformação e com o _feedback_ dos alunos dos Estágios Básico e Avançado de Geoinformação para Corpo de Tropa bem como de demais usuários do plugin, visando também facilitar sua utilização por OM de Corpo de Tropa. Este manual está dividido em tópicos de acordo com suas funcionalidades. 
 
-Atualmente o plugin conta com 17 recursos apresentados a seguir.
+Atualmente o plugin conta com 18 recursos apresentados a seguir.
 
 ## BDGEx
 
