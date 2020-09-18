@@ -170,6 +170,10 @@ Para geocodificação direta é necessário escolher o arquivo .csv de entrada. 
 
 Para geocodificação reversa basta escolher a camada de pontos e definir o nome do novo atributo que será gerado que conterá os endereços encontrados.
 
+Na parte inferior é possível escolher o serviço de geocodificação e a chave de API do mesmo (a qual deve ser obtida no site do próprio serviço).
+
+Ao apertar o botão `Geocodificar`, na parte inferior, o processamento será iniciado.
+
 ![geocodificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgToolsOp/imagens/geocode.png)
 
 ## Gerador de azimute e distância
