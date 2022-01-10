@@ -247,3 +247,8 @@ Ferramenta que mostra as dimensões da feição enquanto está sendo construída
 A ferramenta adiciona um botão à barra superior do QGIS, ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgToolsOp/imagens/measuretoolicon.png), quando esse botão está ativo as dimensões são exibidas na tela, sendo atualizadas conforme a feição é construída.
 
 ![medição durante aquisição vetorial](https://raw.githubusercontent.com/wiki/dsgoficial/DsgToolsOp/imagens/measuretool.png)
+
+## Mosaicar
+Seleciona-se várias camadas para mosaicar, a moldura e é gerado o mosaico. Pode-se  `Associar imagem e polígonos automaticamente` usando o campo "nome" na moldura ou informando o campo da moldura que contém o nome da imagem correspondente àquele polígono. No caso de imagens com paleta pode-se corrigir automaticamente em `Corrigir paleta, se necessário`. Atenção: não corrigr paleta automaticamente quando selecionar outras camadas de apenas uma banda sem ser paleta, como imagens de MDS. 
+
+![mosaicar](https://raw.githubusercontent.com/wiki/dsgoficial/DsgToolsOp/imagens/mosaicar.png)
